@@ -1,0 +1,122 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f9;
+  color: #333;
+  padding: 10px;
+}
+
+/* Header styling */
+.header {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+/* Grid container for main content */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* Cards styling */
+.card {
+  background: white;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Flexbox inside first card */
+.flex-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap; /* ensures responsiveness */
+}
+
+.flex-item {
+  flex: 1;
+  min-width: 80px;
+  background-color: #e0f7fa;
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+/* Grid inside second card */
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.grid-item {
+  background-color: #ffe0b2;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+/* Footer styling */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #eee;
+  border-radius: 6px;
+}
+
+/* Responsive media queries */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* stack cards vertically on smaller screens */
+  }
+
+  .grid-box {
+    grid-template-columns: 1fr 1fr; /* adapt grid items to 2 columns */
+  }
+}
+
+@media (max-width: 500px) {
+  .grid-box {
+    grid-template-columns: 1fr; /* single column for very small screens */
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
